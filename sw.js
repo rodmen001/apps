@@ -2,7 +2,7 @@
    Generado por hacer_publico.py - no editar a mano. */
 'use strict';
 
-var CACHE = 'apps-355ba505';
+var CACHE = 'apps-09d401ec';
 var ARCHIVOS = ["./", "index.html", "styles.css", "logo.svg", "manifest.webmanifest"];
 
 self.addEventListener('install', function (ev) {
